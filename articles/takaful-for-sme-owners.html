@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Takaful for SME Owners: What Your Business Is Really Covered For | Halal Growth</title>
+<meta name="description" content="A trader's godown burned, and his Takaful paid half the loss. A banker's plain guide to how Takaful works in Pakistan, what an SME should actually cover, and the one calculation, the condition of average, that decides whether a claim pays in full." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F4EF;
+  --surface:#FFFFFF;
+  --surface-2:#EDF2EE;
+  --surface-3:#E6EDE8;
+  --ink:#14211B;
+  --ink-2:#2E4238;
+  --muted:#5E7268;
+  --line:#D9E0D8;
+  --emerald:#0B4A33;
+  --emerald-2:#117A55;
+  --emerald-dark:#072E20;
+  --gold:#B7892E;
+  --gold-2:#8A6518;
+  --gold-bg:#FBF3D9;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(11,74,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1411;
+    --surface:#16211B;
+    --surface-2:#1B2A22;
+    --surface-3:#22352B;
+    --ink:#EDF3EF;
+    --ink-2:#C9D8CE;
+    --muted:#9DB0A4;
+    --line:#2B3F34;
+    --emerald:#35C48D;
+    --emerald-2:#4ED3A3;
+    --emerald-dark:#0B2E21;
+    --gold:#E2B44A;
+    --gold-2:#E2B44A;
+    --gold-bg:#2E2A12;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--emerald);text-decoration-color:color-mix(in srgb, var(--emerald) 40%, transparent);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px 56px}
+
+/* Top strip */
+.topstrip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.mark{width:44px;height:44px;border-radius:11px;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.02em;flex:none}
+@media (prefers-color-scheme: dark){.mark{color:#072E20}}
+.brand b{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.brand span{display:block;font-size:12.5px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+.top-link{font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.top-link:hover{border-color:var(--emerald)}
+
+/* Article */
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-2)}
+.article{max-width:760px;margin:34px auto 0}
+.article h1{font-family:"Newsreader",Georgia,serif;font-size:40px;line-height:1.12;letter-spacing:-.02em;margin:10px 0 22px;font-weight:700}
+.article .standfirst{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:22px;line-height:1.45;color:var(--ink-2);margin:0 0 26px;padding-left:18px;border-left:3px solid var(--gold)}
+.article p{font-size:16.5px;line-height:1.8;color:var(--ink-2);margin:0 0 20px}
+.article strong{color:var(--ink)}
+.article h2{font-family:"Newsreader",Georgia,serif;font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:38px 0 14px;color:var(--ink)}
+.article h3{font-size:19px;line-height:1.35;font-weight:700;margin:30px 0 10px;color:var(--ink)}
+.article hr{border:0;height:1px;background:var(--line);margin:34px 0}
+.article ul{margin:0 0 20px;padding-left:22px}
+.article li{font-size:16.5px;line-height:1.75;color:var(--ink-2);margin-bottom:8px}
+.article li strong{color:var(--ink)}
+
+/* Comparison table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:24px 0 26px;background:var(--surface);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--surface-2);padding:12px 14px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td{padding:12px 14px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;color:var(--ink-2)}
+td:first-child{font-family:"IBM Plex Sans",sans-serif;font-weight:600;color:var(--ink)}
+th.num, td.num{text-align:right}
+
+/* Checklist */
+.checklist{list-style:none;margin:6px 0 26px;padding:0;display:grid;gap:12px;counter-reset:q}
+.checklist li{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15.5px;line-height:1.7;color:var(--ink-2);margin:0}
+.checklist li::before{counter-increment:q;content:counter(q);width:26px;height:26px;flex:none;border-radius:50%;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;margin-top:3px}
+@media (prefers-color-scheme: dark){.checklist li::before{color:#072E20}}
+.checklist li strong{color:var(--ink)}
+
+/* Calculator callout */
+.callout{background:var(--emerald-dark);color:#EAF6EF;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin:30px 0 8px}
+.callout h3{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#E9C86B;font-family:"IBM Plex Sans",sans-serif;font-weight:700}
+.callout p{margin:0 0 16px;font-size:15px;color:#CDE8D8;line-height:1.65}
+.callout .cta{display:inline-block;background:#E9C86B;color:#072E20;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;text-decoration:none}
+.callout .cta:hover{filter:brightness(1.05)}
+
+/* Disclaimer + footer */
+.disclaimer{background:var(--gold-bg);border:1px solid color-mix(in srgb, var(--gold) 28%, var(--line));border-radius:14px;padding:18px 20px;font-size:13.5px;color:var(--ink-2);line-height:1.65;max-width:760px;margin:34px auto 0}
+.disclaimer strong{color:var(--gold-2)}
+footer{margin:28px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;max-width:760px}
+@media (max-width:620px){
+  .wrap{padding:0 14px 44px}
+  .article h1{font-size:31px}
+  .article .standfirst{font-size:19px}
+  .article p,.article li{font-size:15.5px}
+  .checklist li{font-size:14.5px;padding:15px}
+  table{font-size:12.5px}
+  th,td{padding:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <a class="brand" href="../" aria-label="Halal Growth — home">
+      <div class="mark" aria-hidden="true">HG</div>
+      <div><b>Halal Growth</b><span>By Irshad Ahmad Khan — SME &amp; Islamic Banking</span></div>
+    </a>
+    <a class="top-link" href="../tools/">Tools</a>
+  </div>
+
+  <article class="article">
+    <div class="kicker">Halal Growth: SME banking, from the other side of the desk</div>
+    <h1>Takaful for SME Owners: What Your Business Is Really Covered For</h1>
+
+    <p class="standfirst"><em>He had paid for protection. The protection did not match the risk. That gap, between what you bought and what you think you bought, is where SME Takaful claims are won and lost.</em></p>
+
+    <p>The call came on a Sunday evening. A trader I had known for years, a man who had built his business from one shop into a small chain of godowns, rang me from outside his warehouse. There had been a fire that afternoon. Not a big one, as fires go. One section of stock, some packing material, a part of the roof. He was not hurt, his staff were not hurt, and by the time he called me the fire brigade had gone. What was left was the question every businessman dreads asking out loud: who pays for this?</p>
+
+    <p>He had a bank facility against that stock. He had a Takaful cover on it too, because the bank had asked for one when the facility was sanctioned. So he assumed the answer was simple. The cover would pay, the stock would be replaced, and life would go on. It did not work out that way, and the reason it did not is the subject of this article. It was not that Takaful had failed him. It was that nobody had ever explained to him what he had actually bought, and what he had not.</p>
+
+    <p>In 28+ years of SME banking, I have watched this scene repeat itself in different forms. A delivery van written off in an accident, and the owner discovering the cover was for third party liability only. A shipment damaged at the port, and the marine cover expiring the day the goods were unloaded. A partner dying suddenly, and the family discovering the business had no cover on the one life it could not afford to lose. Each time, the business had paid for protection. Each time, the protection did not match the risk.</p>
+
+    <hr>
+
+    <h2>What Takaful actually is</h2>
+
+    <p>The word means mutual guarantee, and that is exactly what it is. A group of people put money into a common pool. When one of them suffers a defined loss, the pool pays. When nobody claims, or when claims are less than what came in, the leftover belongs to the people who paid in. Nobody is selling you a promise. Everyone is helping carry everyone else's risk.</p>
+
+    <p>That difference matters, because it is the reason conventional insurance sits uneasily with many Muslim business owners. In a conventional policy, you pay a premium to a company, and the company keeps the money whether you claim or not. The contract is an exchange: a fixed payment now for an uncertain payment later, and the company's profit comes from paying out less than it takes in. Scholars have long objected to that structure on three grounds. The uncertainty in the exchange, the interest earned on the money while the company holds it, and the element of chance in who gains and who loses. Takaful rebuilds the arrangement so those objections fall away. Your payment is a donation, called tabarru, into a shared fund. The fund is not the company's money. The company manages it for a disclosed fee, and the fund's investments must be Shariah compliant.</p>
+
+    <p>In Pakistan, the structure most operators use is called Wakalah-Waqf. The operator's shareholders first create a waqf, an endowment, which becomes the Participants' Takaful Fund. Your contribution enters that fund as a donation. The operator acts as your agent, a wakeel, and takes an agreed fee for running the pool, underwriting the risk, and handling claims. That fee is commonly in the range of a fifth to a third of the contribution, though it varies by plan and must be disclosed in your membership document. If the fund ends the year with a surplus after claims and expenses, the surplus belongs to the participants, not to the company's shareholders. If claims exceed the fund, the shareholders must lend the fund money as qard hasana, an interest free loan, to cover the shortfall, recovered from future surpluses.</p>
+
+    <p>For savings type plans, the contribution is split. One part goes into the Takaful fund as tabarru for protection. The rest goes into a Participants' Investment Fund, invested in Shariah compliant instruments in your name. That is the part you should read most carefully, because it is where the charges live.</p>
+
+    <h2>How big is this in Pakistan, really</h2>
+
+    <p>Takaful is no longer a niche product for the very pious. It is a real market, regulated by the Securities and Exchange Commission of Pakistan under the Insurance Ordinance 2000 and the Takaful Rules 2012. The Commission's Insurance Industry Statistics 2025 put the whole insurance industry's gross premium at Rs 778 billion in 2025, up 15 percent on the year before. Takaful contributions within that total reached Rs 123 billion, up 27 percent from Rs 97 billion the year before, and now about 16 percent of the entire industry.</p>
+
+    <p>The shape of the general Takaful market tells you what businesses are actually buying. Of the Rs 123 billion, family Takaful took in Rs 81 billion and general Takaful Rs 42 billion, growing 33 percent in a year. Motor is the largest class at 38 percent of general Takaful contributions. Health is next at 33 percent, and it has grown from Rs 2 billion in 2020 to Rs 14 billion in 2025. Fire is 17 percent. Marine and miscellaneous are 6 percent each. Insurance penetration in the country is still only 0.7 percent, which means most businesses, including most SMEs, are walking around unprotected. That is not a sales pitch. It is the regulator's own number.</p>
+
+    <p>There are two kinds of provider. Dedicated Takaful operators do nothing else, among them Pak-Qatar Family Takaful and Dawood Family Takaful on the family side, and Pak-Qatar General Takaful, Salaam Takaful and TPL Takaful on the general side. Then there are the window operations, Takaful departments inside conventional insurers, licensed by the SECP since 2015. EFU's Hemayah window was the first, in January 2015, and Jubilee, IGI, Adamjee, Askari and the state owned State Life followed. A window is not a separate company, but its Takaful fund is kept separate, and it must have its own Shariah board or advisor.</p>
+
+    <h2>What an SME owner should actually cover</h2>
+
+    <p>Start from the risks, not from the products. Walk through your business the way a fire would, or a thief would, and write down what would hurt.</p>
+
+    <p>First, the property and the stock. Your godown, your shop, your factory building, the raw material and finished goods inside it. Fire Takaful covers fire, lightning, explosion, and usually the riot and strike damage that so often follows a disturbance in a market area. If your stock is financed by a bank, the bank will ask for this cover anyway, and will be named in it. That is not a formality. If the stock burns, the claim first settles what you owe the bank, and the balance comes to you. Understand that before you need it, not after.</p>
+
+    <p>Second, the vehicles. Every delivery van, every bike, every car the business runs. Motor Takaful is the largest class of general Takaful for a reason. Read whether the cover is comprehensive or third party only. Third party only pays the other person's loss, not yours. I have seen owners discover this distinction standing beside a wrecked van.</p>
+
+    <p>Third, the goods in transit. If you import raw material or export finished goods, marine Takaful covers the journey. Check where the cover starts and ends, because a policy that ends at the port does not help you when the goods are damaged on the truck home.</p>
+
+    <p>Fourth, your people. Group family Takaful and group health Takaful for your staff are not luxuries. A key employee's family is protected if the worst happens, and your staff's hospital bills stop landing on your desk as informal loans. For a small business, the death or long illness of a partner or a key manager is itself a business risk, and a family Takaful plan on that life is the cheapest succession plan you will ever buy.</p>
+
+    <p>Fifth, the quiet ones: burglary, machinery breakdown, and the money in transit between your shop and the bank. Small covers, small contributions, and the claims I see most often.</p>
+
+    <h2>The worked example: the arithmetic of being half covered</h2>
+
+    <p>Let me show you the numbers on the case I opened with, because the arithmetic is where the lesson lives. I have kept the figures round, so the calculation is easy to follow.</p>
+
+    <p>A trader holds stock in his godown worth Rs 20 million. That is the real value, at cost. He takes a fire Takaful cover for Rs 10 million, half the value, because the contribution is lower and, in his words, nothing has ever happened to his godown in twenty years. A fire breaks out and destroys stock worth Rs 4 million.</p>
+
+    <p>He expects Rs 4 million. He receives Rs 2 million. Here is why.</p>
+
+    <p>Takaful, like conventional insurance, applies what the industry calls the condition of average. The claim is reduced in the same proportion as the cover falls short of the real value. The sum covered is Rs 10 million. The real value is Rs 20 million. So he is covered for one half of the risk. His loss is Rs 4 million. One half of Rs 4 million is Rs 2 million. That is what the fund pays. The other Rs 2 million is his own loss, and it comes straight out of his working capital.</p>
+
+    <p>Now look at what he saved by halving the cover. Contributions are charged on the sum covered, so halving the cover roughly halves the contribution. Take a round illustrative rate of one percent a year, simply to make the arithmetic visible. Full cover on Rs 20 million would cost about Rs 200,000 a year. Half cover on Rs 10 million costs about Rs 100,000 a year. He saved Rs 100,000. He lost Rs 2,000,000. He saved one lakh to lose twenty lakh, and he made that bargain every year he renewed.</p>
+
+    <p>That is the whole story of underinsurance in one calculation. It is the commonest and most expensive mistake I see in SME Takaful, and it is made by careful men who would never dream of undervaluing anything else they own. The fix is simple and it costs nothing but honesty. Insure the stock at its real value, update the value when prices rise, and declare your stock properly when the policy asks for a declaration. A cover bought on a value from three years ago is a cover bought for a business that no longer exists.</p>
+
+    <h2>What can go wrong</h2>
+
+    <p>Underinsurance is the biggest trap, but it is not the only one.</p>
+
+    <p>A claim can be weakened or refused because the loss was reported late. Every membership document gives a time limit for intimating a claim, often measured in days. Tell the operator the same day, in writing, and keep a copy. A phone call is not a record.</p>
+
+    <p>A claim can fail on documents. A fire claim needs the fire brigade report and the purchase invoices for the stock. A theft claim needs the police report. A motor claim needs the driving licence and the registration. Keep your purchase records, your stock registers and your vehicle papers where you can find them in an hour, not a week.</p>
+
+    <p>A claim can fail because the cover never matched the risk in the first place. The policy covers the godown at one address and the stock was moved to another. The policy covers the owner driving, and the van was driven by a helper without a licence. The policy excludes goods stored in the open, and the stock was under a tarpaulin in the yard. Every one of these is written in the membership document, in plain language, and almost nobody reads it until the day it matters.</p>
+
+    <p>A cover can quietly lapse. The bank facility is repaid, the bank stops asking, and the Takaful is not renewed. Six months later there is a fire and there is nothing. Or the contribution is missed because the debit instruction was on an account that was closed. Put the renewal date in your diary the way you put a cheque date in it. And a cover can be sold badly. An agent fills the proposal form, guesses the values, ticks the boxes, and you sign without reading. The form is your statement. If the values on it are wrong, the claim is measured against those values, and the agent is long gone. Fill it yourself, or read every line before you sign.</p>
+
+    <h2>A short checklist before you buy or renew</h2>
+
+    <ul>
+      <li>List every asset the business would miss: property, stock, vehicles, goods in transit, machinery, cash in hand.</li>
+      <li>Value the stock at today's cost, not at the price from three years ago, and update it every renewal.</li>
+      <li>Read the membership document, especially the exclusions and the claim time limits, before you pay.</li>
+      <li>Check the operator is licensed by the SECP, and whether it is a dedicated operator or a window. Both are legitimate. Know which one you are dealing with.</li>
+      <li>Ask, in writing, how the surplus is treated, what the wakalah fee is, and what happens to your cover if you miss a contribution.</li>
+      <li>If the asset is financed, confirm the bank is named in the cover and understand that a claim settles the bank's share first.</li>
+      <li>Keep a claim file ready: invoices, stock register, vehicle papers, police and fire brigade contacts.</li>
+      <li>Diary the renewal date, and renew before it, not after.</li>
+    </ul>
+
+    <h2>The bottom line</h2>
+
+    <p>Takaful is not a cost to be minimised. It is the price of sleeping well while your money sits in a godown, on a road, or on a ship. The trader I opened with rebuilt his stock, and he did it from his own pocket for the half the fund did not pay. He still has the same business, the same godown, and the same fire risk. What changed is that he now insures the full value, and he reads the document before he signs it.</p>
+
+    <p>Ask yourself one question, and answer it honestly. If your godown burned tonight, or your delivery van was written off tomorrow, or your best manager did not come home, would the business survive the month? If the answer is no, then the gap is not in your sales or your margins. It is in your cover.</p>
+
+    <p><em>Before you apply anywhere, run the two tests on yourself: our free <strong>DSCR calculator</strong> measures whether your cash flow can carry a new instalment, and the <strong>financial ratios tool</strong> reads your business the way a bank's appraisal will. Both are on the tools page.</em></p>
+
+    <p>The tools page is here:</p>
+    <p><a href="../tools/">https://irshadakhan-halalgrowth.github.io/tools/</a></p>
+
+    <div class="callout">
+      <h3>Free tools</h3>
+      <p>Run the two tests before you sign: check whether your cash flow can carry the instalment, and read your ratios the way a bank's appraisal will.</p>
+      <a class="cta" href="../tools/">Open the free tools →</a>
+    </div>
+
+    <p>If you want the wider picture of how Islamic finance contracts work, Takaful alongside Murabaha, Musharakah and Ijarah, it is set out in plain language in my <a href="https://irshadkhan92.gumroad.com/l/jtbxby" target="_blank" rel="noopener">Islamic Banking &amp; Finance Handbook</a> on Gumroad.</p>
+
+    <p>Irshad Ahmad Khan | Senior SME &amp; Commercial Banker</p>
+
+    <p><em>Rates, rules and figures in this article are as published on 1 December 2026, and must be confirmed with the bank or the issuing authority before acting. This article is general guidance, not financial advice for any specific business.</em></p>
+
+  </article>
+
+  <div class="disclaimer">
+    <strong>Please note:</strong> This article is educational content based on general banking practice. It is not a financing offer, a credit decision, or financial advice. Bank policies, State Bank regulations and scheme terms change over time, always confirm the current requirements with your bank before applying.
+  </div>
+
+  <footer>
+    <span>Halal Growth — Islamic finance for SME &amp; commercial banking, by Irshad Ahmad Khan, Senior SME and Commercial Banking.</span>
+    <span><a href="../">Home</a> · <a href="../tools/">Tools</a> · Contact: halalgrowth.iak@gmail.com</span>
+  </footer>
+</div>
+</body>
+</html>
