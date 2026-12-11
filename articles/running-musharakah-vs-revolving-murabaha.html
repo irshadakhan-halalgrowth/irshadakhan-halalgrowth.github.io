@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Working Capital in Islamic Finance: Running Musharakah vs Revolving Murabaha | Halal Growth</title>
+<meta name="description" content="Working capital breathes, so the facility should too. A banker's ninety day Rs 8 million comparison of Running Musharakah and revolving Murabaha: the partnership shared Rs 150,000 in a modest quarter against Rs 300,000 fixed on day one, with the loss quarter, the profit ceiling and the traps in each structure worked out in rupees." />
+<meta property="og:title" content="Working Capital in Islamic Finance: Running Musharakah vs Revolving Murabaha | Halal Growth" />
+<meta property="og:description" content="Working capital breathes, so the facility should too. A banker's ninety day Rs 8 million comparison of Running Musharakah and revolving Murabaha: the partnership shared Rs 150,000 in a modest quarter against Rs 300,000 fixed on day one, with the loss quarter, the profit ceiling and the traps in each structure worked out in rupees." />
+<meta property="og:image" content="https://irshadakhan-halalgrowth.github.io/articles/running-musharakah-banner.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F4EF;
+  --surface:#FFFFFF;
+  --surface-2:#EDF2EE;
+  --surface-3:#E6EDE8;
+  --ink:#14211B;
+  --ink-2:#2E4238;
+  --muted:#5E7268;
+  --line:#D9E0D8;
+  --emerald:#0B4A33;
+  --emerald-2:#117A55;
+  --emerald-dark:#072E20;
+  --gold:#B7892E;
+  --gold-2:#8A6518;
+  --gold-bg:#FBF3D9;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(11,74,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1411;
+    --surface:#16211B;
+    --surface-2:#1B2A22;
+    --surface-3:#22352B;
+    --ink:#EDF3EF;
+    --ink-2:#C9D8CE;
+    --muted:#9DB0A4;
+    --line:#2B3F34;
+    --emerald:#35C48D;
+    --emerald-2:#4ED3A3;
+    --emerald-dark:#0B2E21;
+    --gold:#E2B44A;
+    --gold-2:#E2B44A;
+    --gold-bg:#2E2A12;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--emerald);text-decoration-color:color-mix(in srgb, var(--emerald) 40%, transparent);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px 56px}
+
+/* Top strip */
+.topstrip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.mark{width:44px;height:44px;border-radius:11px;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.02em;flex:none}
+@media (prefers-color-scheme: dark){.mark{color:#072E20}}
+.brand b{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.brand span{display:block;font-size:12.5px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+.top-link{font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.top-link:hover{border-color:var(--emerald)}
+
+/* Article */
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-2)}
+.article{max-width:760px;margin:34px auto 0}
+.article h1{font-family:"Newsreader",Georgia,serif;font-size:40px;line-height:1.12;letter-spacing:-.02em;margin:10px 0 22px;font-weight:700}
+.article .standfirst{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:22px;line-height:1.45;color:var(--ink-2);margin:0 0 26px;padding-left:18px;border-left:3px solid var(--gold)}
+.article p{font-size:16.5px;line-height:1.8;color:var(--ink-2);margin:0 0 20px}
+.article strong{color:var(--ink)}
+.article h2{font-family:"Newsreader",Georgia,serif;font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:38px 0 14px;color:var(--ink)}
+.article h3{font-size:19px;line-height:1.35;font-weight:700;margin:30px 0 10px;color:var(--ink)}
+.article hr{border:0;height:1px;background:var(--line);margin:34px 0}
+.article ul{margin:0 0 20px;padding-left:22px}
+.article li{font-size:16.5px;line-height:1.75;color:var(--ink-2);margin-bottom:8px}
+.article li strong{color:var(--ink)}
+
+/* Comparison table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:24px 0 26px;background:var(--surface);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--surface-2);padding:12px 14px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td{padding:12px 14px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;color:var(--ink-2)}
+td:first-child{font-family:"IBM Plex Sans",sans-serif;font-weight:600;color:var(--ink)}
+th.num, td.num{text-align:right}
+
+/* Checklist */
+.checklist{list-style:none;margin:6px 0 26px;padding:0;display:grid;gap:12px;counter-reset:q}
+.checklist li{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15.5px;line-height:1.7;color:var(--ink-2);margin:0}
+.checklist li::before{counter-increment:q;content:counter(q);width:26px;height:26px;flex:none;border-radius:50%;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;margin-top:3px}
+@media (prefers-color-scheme: dark){.checklist li::before{color:#072E20}}
+.checklist li strong{color:var(--ink)}
+
+/* Calculator callout */
+.callout{background:var(--emerald-dark);color:#EAF6EF;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin:30px 0 8px}
+.callout h3{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#E9C86B;font-family:"IBM Plex Sans",sans-serif;font-weight:700}
+.callout p{margin:0 0 16px;font-size:15px;color:#CDE8D8;line-height:1.65}
+.callout .cta{display:inline-block;background:#E9C86B;color:#072E20;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;text-decoration:none}
+.callout .cta:hover{filter:brightness(1.05)}
+
+/* Disclaimer + footer */
+.disclaimer{background:var(--gold-bg);border:1px solid color-mix(in srgb, var(--gold) 28%, var(--line));border-radius:14px;padding:18px 20px;font-size:13.5px;color:var(--ink-2);line-height:1.65;max-width:760px;margin:34px auto 0}
+.disclaimer strong{color:var(--gold-2)}
+footer{margin:28px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;max-width:760px}
+@media (max-width:620px){
+  .wrap{padding:0 14px 44px}
+  .article h1{font-size:31px}
+  .article .standfirst{font-size:19px}
+  .article p,.article li{font-size:15.5px}
+  .checklist li{font-size:14.5px;padding:15px}
+  table{font-size:12.5px}
+  th,td{padding:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <a class="brand" href="../" aria-label="Halal Growth home">
+      <div class="mark" aria-hidden="true">HG</div>
+      <div><b>Halal Growth</b><span>By Irshad Ahmad Khan, SME &amp; Islamic Banking</span></div>
+    </a>
+    <a class="top-link" href="../tools/">Tools</a>
+  </div>
+  <article class="article">
+    <div class="kicker">Halal Growth: SME banking, from the other side of the desk</div>
+    <h1>Working Capital in Islamic Finance: Running Musharakah vs Revolving Murabaha</h1>
+
+    <p class="standfirst"><em>Your need does not sit still. In the season you need eighty lakh, two months later you need twenty. The facility should breathe with it.</em></p>
+
+    <p>A cloth trader once put his problem to me in one sentence, and I have never heard it said better. &quot;My need does not sit still,&quot; he said. &quot;In the season I need eighty lakh. Two months later I need twenty. The bank wants to sell me one fixed thing for a need that breathes.&quot;</p>
+    <p>He was right, and his sentence is the whole subject of this article. Working capital is not a machine you buy once. It is stock going out, buyers paying late, wages due on Friday. The amount you need rises and falls with the season. In 28+ years of SME banking I have watched owners choose a facility by its headline rate, then spend a year fighting the shape of it. The shape matters more than the rate. Two Islamic structures are offered for this job in Pakistan, Running Musharakah and the Murabaha limit traders call revolving Murabaha. Picking the wrong shape can cost you lakhs even when the rate looks identical.</p>
+    <h2>First, an honest word about the word revolving</h2>
+    <p>Let me clear up a misunderstanding that causes real trouble at signing. A Murabaha does not revolve. A Murabaha is a sale. The bank buys identified goods, takes ownership and its risk, then sells them to you at a disclosed cost plus an agreed profit. Once that sale is done, the goods are yours and the price is fixed. The State Bank's essentials say it plainly: a Murabaha cannot be rolled over, because goods once sold to the client cannot be resold to him under the same contract. A buy-back of goods you already own is prohibited for the same reason.</p>
+    <p>So when a bank sanctions a Murabaha limit of one crore, what revolves is the limit, not the contract. Every drawdown needs a fresh purchase of real goods, a fresh transfer of ownership and risk to the bank, and a fresh sale at a price agreed that day. Ten small purchases mean ten Murabahas, each with its own documents. That is what keeps the sale a sale. A Murabaha limit will never behave like an overdraft. There is no cash in a Murabaha, only goods, bought and sold, one transaction at a time.</p>
+    <p>Running Musharakah is built the other way round. It is a partnership, based on Shirkat-ul-Aqd, in which you and the bank mix capital in the operating activities of your business. You draw and repay against the limit as your cycle demands, and the bank's money in your business rises and falls day by day. The bank sells you nothing. It becomes your partner, shares profit at an agreed ratio, and shares a loss in proportion to capital, the rule in the State Bank's essentials and in AAOIFI Shariah Standard No. 12. No lump sum profit can be fixed for either partner. The moment a fixed return on money is promised regardless of results, it stops being a partnership.</p>
+    <h2>How the profit is actually worked out in Running Musharakah</h2>
+    <p>This is where owners get confused, because the bank will still quote something that sounds like a rate. Let me explain what that number is, and what it is not.</p>
+    <p>At sanction, the bank estimates the total capital your operating cycle employs, from your cost of goods sold and stock and receivable turnover. The bank's investment is its average daily balance. Your investment is the total minus the bank's share. Those figures give the investment ratio, and that ratio drives the sharing.</p>
+    <p>During the quarter, the bank usually debits provisional profit on daily balances at an expected rate. Treat that debit as an advance, not a final bill. At period end, actual profit is calculated, normally at gross level, meaning sales less cost of goods sold with the adjustments your documents define. Profit up to a ceiling, the expected rate on the total investment, is shared in the investment ratio. Profit above the ceiling goes almost entirely to you, with only a minimal bank share under the second tier. That two tier design is standard in Pakistani Running Musharakah products, and it is why the bank's take lands near its expected rate in a good quarter but falls below it in a poor one. A loss is shared in the capital ratio and provisional profit is adjusted, except loss from your negligence, misconduct or breach, which remains yours. That is why the bank still takes security. It protects against misconduct. It does not turn partnership capital into a guaranteed loan.</p>
+    <p>One pricing point. Musharakah is not priced by simply bolting a spread onto KIBOR the way a Murabaha sale is. The State Bank has required Islamic banks to state their own pricing method for participatory financing, approved by their Shariah boards. The expected rate will still sit near market rates, because depositors must be paid. On 9 December 2026, three month KIBOR stood at 12.30 percent on the offer side, with the policy rate at 12 percent since 27 October 2026. Your offer letter will carry its own expected rate, profit sharing tiers and definition of profit. Those three lines are worth more than any headline.</p>
+    <h2>The worked example: one trader, one quarter, two structures</h2>
+    <p>Take our cloth trader, with a sanctioned limit of Rs 10,000,000 and a ninety day season. He draws Rs 8,000,000 for the first thirty days, Rs 5,000,000 for the next thirty as recoveries come in, and Rs 2,000,000 for the last thirty. His average balance is Rs 5,000,000 and his daily balances add up to Rs 450,000,000 of rupee-days. His own capital in the cycle is Rs 10,000,000, so total Musharakah investment is Rs 15,000,000 and the bank's investment ratio is one third.</p>
+    <p>Price both structures at the same 15 percent a year: three month KIBOR at 12.30 percent plus an illustrative spread of 2.70 percent, chosen by me to keep the arithmetic clean. It is not a quote from any bank.</p>
+    <p>Under Running Musharakah, provisional profit is the daily product at the expected rate: Rs 450,000,000 at 15 percent, divided by 365, which is Rs 184,932. The profit ceiling is the same rate on the total investment: Rs 15,000,000 at 15 percent for ninety days, which is Rs 554,795. The bank's one third share of that ceiling is Rs 184,932, the same figure, as it should be.</p>
+    <p>Now let the quarter end three ways. In a modest quarter, gross profit is Rs 450,000, below the ceiling, so it is shared in the investment ratio. The bank takes Rs 150,000, you keep Rs 300,000, and the provisional debit is adjusted down by Rs 34,932. In a strong quarter, gross profit is Rs 900,000. Up to the ceiling the bank takes Rs 184,932. The excess of Rs 345,205 falls in the second tier, where in this example the bank takes 0.1 percent, just Rs 345. The bank's total is Rs 185,277. Notice what the tiers do. In a good quarter the bank does not share your success beyond its expected return, and in a poor quarter it does not collect the full expected return either. In a loss quarter, a gross loss of Rs 300,000, the bank bears one third, Rs 100,000, and the provisional profit is reversed in the adjustment, because there was no profit to share.</p>
+    <p>Under a Murabaha limit, the bank buys Rs 8,000,000 of cloth at the start of the season and sells it to him at 15 percent for the three month tenor. Profit is Rs 300,000 and the price he owes is Rs 8,300,000, fixed on day one. When his need falls to Rs 2,000,000 in the third month, the price does not fall with it. He financed the peak purchase for the full tenor, because that is what a sale of goods is. If the cloth sells at a loss, he still owes Rs 8,300,000. If he settles early, any rebate is a matter of his bank's ibra policy, not a right he can demand, so ask for that policy in writing before signing.</p>
+    <p>In the modest quarter, Running Musharakah cost Rs 150,000 of shared profit against Rs 300,000 of fixed Murabaha profit, a difference of Rs 150,000. It came from one thing: the partnership followed his daily need and his actual result, while the sale financed his peak need regardless of result. In the strong quarter the gap narrows to Rs 114,723, because the ceiling held the bank's share near its expected return.</p>
+    <p>Now the fairness check, because a banker owes you both sides. The Murabaha trader could have bought in smaller tranches, closer to his average need. Purchases timed to his cycle would have brought the profit nearer to Rs 187,500, which is 15 percent on an average Rs 5,000,000 for a quarter. But each tranche needs fresh, identifiable goods, a supplier invoice in the bank's name, and a genuine bank purchase before the sale to you. And some needs a Murabaha cannot meet at all. It cannot finance wages, rent, freight or the gap while a buyer delays payment, because none of those are goods the bank can buy and sell. It cannot refinance stock already in your godown, because that would be a buy-back. If your need is a single purchase of stock with a known sale date, Murabaha is simple and its price is known to the rupee before you sign. If your need breathes and mixes purchases with expenses, the partnership shape fits, provided your accounts can carry the reporting it demands.</p>
+    <h2>What can go wrong in each</h2>
+    <p>In Running Musharakah, the first trap is the definition of profit. Sharing is usually at gross level, not on net profit. Rent, salaries, depreciation and tax may sit below that line, so a business with thin net profit can still owe the bank a share of healthy gross profit. Ask which expenses are deducted before sharing, and get the answer in the documents.</p>
+    <p>The second trap is reporting. The final adjustment depends on your quarterly figures, stock statements and receivables. Owners who keep one set of numbers for the tax return and another for the bank will find this facility uncomfortable, and rightly so. A partner is entitled to see the books. Fix weak reporting first, or choose the sale structure and accept its fixed price.</p>
+    <p>The third trap is the provisional debit. It lands during the quarter whether the season has paid you yet or not. Keep a cash cushion for it, and diarise the adjustment date so a refund due to you does not sit unclaimed. The fourth is renewal. Limits are sanctioned for a period, commonly a year, and renewed on review. Never build a season on the assumption that last year's limit is this year's limit.</p>
+    <p>In Murabaha, the traps are the mirror image. The first is tenor mismatch. If your stock turns in sixty days but your Murabaha runs ninety, you pay profit for thirty days you did not need. Match the tenor to your real sale and collection cycle. The second is paperwork. Every purchase is a transaction, and shortcuts such as invoices arranged after the goods have already reached the buyer are exactly what destroys the validity of the sale. The third is the fixed price in a falling market. It protects you when rates rise and costs you when they fall. The fourth is late payment. The price cannot increase because you paid late. Banks instead take an undertaking that a late payer will pay a specified amount to charity, so delay is discouraged without becoming bank income. Your credit record still suffers, and your next spread will remember it.</p>
+    <h2>A short checklist before you choose</h2>
+    <ul class="checklist">
+    <li>Write your need month by month for one season. If the peak is double the average, a daily balance partnership deserves a serious look.</li>
+    <li>Ask whether your need is goods only, or goods plus wages, freight and receivable gaps. Goods only points to Murabaha. A mixed cycle points to Running Musharakah.</li>
+    <li>For Running Musharakah, ask how total investment is calculated, which expenses are deducted before sharing, what the two tiers are, and when provisional profit is adjusted.</li>
+    <li>For Running Musharakah, ask how a loss quarter is settled, in rupees, and what conduct would make a loss yours alone.</li>
+    <li>For Murabaha, ask for the total price in rupees, and what happens if you settle thirty days early.</li>
+    <li>For Murabaha, confirm each purchase will be a genuine bank purchase of identified goods, documented before the sale to you.</li>
+    <li>Ask what security is taken under each structure and what obligation it secures.</li>
+    <li>Run both structures on your seasonal figures and compare rupees paid in a modest, a strong and a loss quarter.</li>
+    <li>Size the limit to your cash flow. Use the DSCR calculator and keep cover at or above 1.25 times as a prudent floor. Your bank may set its own threshold, so ask.</li>
+    </ul>
+    <h2>The bottom line</h2>
+    <p>Running Musharakah and revolving Murabaha are not two prices for the same thing. They are two different promises. The Murabaha promises certainty: a known price for known goods, whatever the season does. The partnership promises fairness to the shape of your need: you share what the activity actually earns, on the balances you actually used, and the bank shares a loss it would never share under a sale. Choose certainty when your purchase is single and timed. Choose the partnership when your need breathes and your books can prove what the season earned. Many SMEs hold both, a Murabaha line for specific purchases and a Running Musharakah for the cycle. That is matching each contract to the job it was designed for.</p>
+    <p>By Irshad Ahmad Khan, Senior SME and Commercial banker, 28+ years in SME and Islamic banking. Halal Growth helps SME owners understand Islamic finance and bank credit in plain language, with free calculators you can run on your own figures.</p>
+    <div class="callout">
+      <h3>Murabaha Financing Workbook</h3>
+      <p>Price a Murabaha on your own figures before you sign: the Murabaha Financing Workbook ($7) works out the true selling price at your cost, profit rate and tenor, so you compare total rupees, not headline rates.</p>
+      <a class="cta" href="https://irshadkhan92.gumroad.com/l/murabaha-workbook" target="_blank" rel="noopener">Get it here</a>
+    </div>
+    <h2>Run your own numbers</h2>
+    <p>Before you sign either structure, run your season through the calculators. The Murabaha calculator shows the true selling price at your cost, profit rate and tenor. The DSCR calculator shows whether your cash flow can carry the limit. If a conventional quote is also on your table, the cost comparison tool puts both in total rupees, the only honest basis for comparison.</p>
+    <p>Free Murabaha, DSCR and cost comparison calculators:</p>
+    <p><a href="../tools/">https://irshadakhan-halalgrowth.github.io/tools/</a></p>
+    <p>How Islamic Banks Set Your Profit Rate:</p>
+    <p><a href="how-islamic-banks-set-your-profit-rate.html">https://irshadakhan-halalgrowth.github.io/articles/how-islamic-banks-set-your-profit-rate.html</a></p>
+    <p>Murabaha vs Conventional Loan: The Numbers Nobody Shows You:</p>
+    <p><a href="murabaha-vs-conventional-loan.html">https://irshadakhan-halalgrowth.github.io/articles/murabaha-vs-conventional-loan.html</a></p>
+    <div class="callout">
+      <h3>Free tools</h3>
+      <p>Run your own season through the free Murabaha and DSCR calculators before you sign either structure, and compare total rupees in a modest, a strong and a loss quarter.</p>
+      <a class="cta" href="../tools/">Open the free tools →</a>
+    </div>
+    <p><em>Please note: this article is educational content for estimation and credit discussion. It is not a financing offer, a Shariah ruling, or financial advice. The 15 percent rate, the 2.70 percent spread and the 0.1 percent second tier in the worked example are illustrations to make the arithmetic visible, not market quotes or any bank's product terms. Rates, product terms and rules are as published on the draft date, Thursday 10 December 2026, and must be confirmed with your bank or the issuing authority before you act.</em></p>
+
+  </article>
+
+  <div class="disclaimer">
+    <strong>Please note:</strong> This article is educational content based on general banking practice. It is not a financing offer, a credit decision, or financial advice. Bank policies, State Bank regulations and scheme terms change over time, always confirm the current requirements with your bank before applying.
+  </div>
+
+  <footer>
+    <span>Halal Growth, Islamic finance for SME &amp; commercial banking, by Irshad Ahmad Khan, Senior SME and Commercial Banking.</span>
+    <span><a href="../">Home</a> · <a href="../tools/">Tools</a> · Contact: halalgrowth.iak@gmail.com</span>
+  </footer>
+</div>
+</body>
+</html>
