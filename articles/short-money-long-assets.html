@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Short Money for Long Assets: The Mismatch That Quietly Kills SME Cash Flow | Halal Growth</title>
+<meta name="description" content="A good machine on twelve month money: Rs 9,000,000 financed, Rs 350,000 monthly cash, a Rs 400,000 monthly gap. The same machine on five year money covers its instalment 1.63 times. Match the money to the asset." />
+<meta property="og:title" content="Short Money for Long Assets: The Mismatch That Quietly Kills SME Cash Flow | Halal Growth" />
+<meta property="og:description" content="A good machine on twelve month money: Rs 9,000,000 financed, Rs 350,000 monthly cash, a Rs 400,000 monthly gap. The same machine on five year money covers its instalment 1.63 times. Match the money to the asset." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F4EF;
+  --surface:#FFFFFF;
+  --surface-2:#EDF2EE;
+  --surface-3:#E6EDE8;
+  --ink:#14211B;
+  --ink-2:#2E4238;
+  --muted:#5E7268;
+  --line:#D9E0D8;
+  --emerald:#0B4A33;
+  --emerald-2:#117A55;
+  --emerald-dark:#072E20;
+  --gold:#B7892E;
+  --gold-2:#8A6518;
+  --gold-bg:#FBF3D9;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(11,74,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1411;
+    --surface:#16211B;
+    --surface-2:#1B2A22;
+    --surface-3:#22352B;
+    --ink:#EDF3EF;
+    --ink-2:#C9D8CE;
+    --muted:#9DB0A4;
+    --line:#2B3F34;
+    --emerald:#35C48D;
+    --emerald-2:#4ED3A3;
+    --emerald-dark:#0B2E21;
+    --gold:#E2B44A;
+    --gold-2:#E2B44A;
+    --gold-bg:#2E2A12;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--emerald);text-decoration-color:color-mix(in srgb, var(--emerald) 40%, transparent);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px 56px}
+
+/* Top strip */
+.topstrip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.mark{width:44px;height:44px;border-radius:11px;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.02em;flex:none}
+@media (prefers-color-scheme: dark){.mark{color:#072E20}}
+.brand b{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.brand span{display:block;font-size:12.5px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+.top-link{font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.top-link:hover{border-color:var(--emerald)}
+
+/* Article */
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-2)}
+.article{max-width:760px;margin:34px auto 0}
+.article h1{font-family:"Newsreader",Georgia,serif;font-size:40px;line-height:1.12;letter-spacing:-.02em;margin:10px 0 22px;font-weight:700}
+.article .standfirst{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:22px;line-height:1.45;color:var(--ink-2);margin:0 0 26px;padding-left:18px;border-left:3px solid var(--gold)}
+.article p{font-size:16.5px;line-height:1.8;color:var(--ink-2);margin:0 0 20px}
+.article strong{color:var(--ink)}
+.article h2{font-family:"Newsreader",Georgia,serif;font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:38px 0 14px;color:var(--ink)}
+.article h3{font-size:19px;line-height:1.35;font-weight:700;margin:30px 0 10px;color:var(--ink)}
+.article hr{border:0;height:1px;background:var(--line);margin:34px 0}
+.article ul{margin:0 0 20px;padding-left:22px}
+.article li{font-size:16.5px;line-height:1.75;color:var(--ink-2);margin-bottom:8px}
+.article li strong{color:var(--ink)}
+
+/* Comparison table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:24px 0 26px;background:var(--surface);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--surface-2);padding:12px 14px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td{padding:12px 14px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;color:var(--ink-2)}
+td:first-child{font-family:"IBM Plex Sans",sans-serif;font-weight:600;color:var(--ink)}
+th.num, td.num{text-align:right}
+
+/* Checklist */
+.checklist{list-style:none;margin:6px 0 26px;padding:0;display:grid;gap:12px;counter-reset:q}
+.checklist li{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15.5px;line-height:1.7;color:var(--ink-2);margin:0}
+.checklist li::before{counter-increment:q;content:counter(q);width:26px;height:26px;flex:none;border-radius:50%;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;margin-top:3px}
+@media (prefers-color-scheme: dark){.checklist li::before{color:#072E20}}
+.checklist li strong{color:var(--ink)}
+
+/* Calculator callout */
+.callout{background:var(--emerald-dark);color:#EAF6EF;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin:30px 0 8px}
+.callout h3{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#E9C86B;font-family:"IBM Plex Sans",sans-serif;font-weight:700}
+.callout p{margin:0 0 16px;font-size:15px;color:#CDE8D8;line-height:1.65}
+.callout .cta{display:inline-block;background:#E9C86B;color:#072E20;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;text-decoration:none}
+.callout .cta:hover{filter:brightness(1.05)}
+
+/* Disclaimer + footer */
+.disclaimer{background:var(--gold-bg);border:1px solid color-mix(in srgb, var(--gold) 28%, var(--line));border-radius:14px;padding:18px 20px;font-size:13.5px;color:var(--ink-2);line-height:1.65;max-width:760px;margin:34px auto 0}
+.disclaimer strong{color:var(--gold-2)}
+footer{margin:28px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;max-width:760px}
+@media (max-width:620px){
+  .wrap{padding:0 14px 44px}
+  .article h1{font-size:31px}
+  .article .standfirst{font-size:19px}
+  .article p,.article li{font-size:15.5px}
+  .checklist li{font-size:14.5px;padding:15px}
+  table{font-size:12.5px}
+  th,td{padding:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <a class="brand" href="../" aria-label="Halal Growth home">
+      <div class="mark" aria-hidden="true">HG</div>
+      <div><b>Halal Growth</b><span>By Irshad Ahmad Khan, SME &amp; Islamic Banking</span></div>
+    </a>
+    <a class="top-link" href="../tools/">Tools</a>
+  </div>
+  <article class="article">
+    <div class="kicker">Halal Growth: SME banking, from the other side of the desk</div>
+<h1>Short Money for Long Assets: The Mismatch That Quietly Kills SME Cash Flow</h1>
+<p class="standfirst"><em>The machine was good. The money was too short. Match the tenure to the asset, or a sound business stays short of cash.</em></p>
+<p>The machine was a good machine. That was never the problem.</p>
+<p>A light engineering owner sat across my desk some years ago with a renewal request in his hand and a look I have seen many times in 28+ years of SME banking. His new machine was running. Orders had improved. His buyers were paying. By every operating measure, the decision to buy it had been right.</p>
+<p>Yet his account was under pressure every month, and now the bank was asking questions he could not comfortably answer.</p>
+<p>The reason sat in one line of his facility letter. He had bought a machine that would earn its cost back over roughly three years, and he had paid for it with a twelve month revolving working capital limit. The machine was long. The money was short. Every month, his business was being asked to behave as if a three year asset could repay itself in one year.</p>
+<p>Nothing dramatic had gone wrong. That is what makes this mistake dangerous. It does not announce itself as a bad investment. It shows up as a good business that is always short of cash.</p>
+<h2>Match the money to the life of what it buys</h2>
+<p>Bankers call this maturity matching, but the idea is simple enough for any owner to use. The repayment period of your financing should match the period over which the thing you bought produces cash.</p>
+<p>Stock that will sell in ninety days belongs on short, revolving money. You draw, you sell, the buyer pays, you repay, and you draw again for the next cycle. A machine that will produce for seven years belongs on term money, repaid in instalments over a sensible part of those seven years. Premises that will serve the business for decades belong on long money, or on your own equity, not on a limit that comes up for renewal every year.</p>
+<p>The structure can be conventional or Islamic. Murabaha, Ijarah and Diminishing Musharakah all have tenures, instalments or rentals, and the same question applies to each one. Does the payment schedule follow the cash the asset actually generates, or does it demand cash the asset has not yet had time to earn?</p>
+<p>Owners often choose the wrong tenure for understandable reasons. A revolving limit is already approved, so using it feels faster than applying for a term facility. A shorter tenure looks cheaper because the total financing cost is lower. A longer tenure looks safer because the monthly instalment is smaller. Each of those instincts contains some truth, and each one can mislead you if it is the only thing you look at.</p>
+<p>The right question is not, &quot;What is the cheapest money?&quot; It is, &quot;What payment can this asset carry, month after month, including in a weak month?&quot;</p>
+<h2>One machine, three tenures, counted honestly</h2>
+<p>Take an illustration, with figures I have chosen to make the arithmetic visible. They are not a bank quote and not any bank&#x27;s product terms.</p>
+<p>A machine costs Rs 12,000,000. The owner puts in Rs 3,000,000 of his own money, one quarter of the cost, and finances Rs 9,000,000. Once installed and running, the machine adds Rs 350,000 a month in cash available for debt service. That is after material, labour, power and other operating costs of running it, and before financing payments and tax.</p>
+<p>On those figures, the machine earns back its full Rs 12,000,000 cost in about 34 months, before financing cost. That is a respectable payback. Now watch what the tenure does to the same machine.</p>
+<p>Suppose the owner uses a twelve month revolving limit for the Rs 9,000,000, because the limit is already there. In twelve months the machine generates Rs 4,200,000 of cash. At renewal, Rs 9,000,000 of principal is due, or must be renewed by a bank that is under no obligation to renew it on the same terms. The shortfall is Rs 4,800,000, and that is before financing cost. Put monthly, the machine would need to produce Rs 750,000 a month to clear the principal in a year. It produces Rs 350,000. The gap is Rs 400,000 a month, every month, from a machine that is performing exactly as planned.</p>
+<p>Where does an owner find that gap? He stretches suppliers. He delays other payments. He draws on the same limit that was meant for stock, so the next order cannot be bought. He asks the bank for an enhancement and calls it growth, when it is really the machine&#x27;s unpaid principal wearing a working capital label. This is how a sound asset slowly strangles a sound business.</p>
+<p>Now put the same Rs 9,000,000 on a five year term. To keep the comparison clean, assume an illustrative financing cost of 15 percent a year on the reducing balance, with level monthly instalments. I use 15 percent only as an arithmetic assumption. The State Bank kept its policy rate at 12 percent at its meeting on 14 December 2026, and your actual cost will be that anchor plus whatever spread or expected return your bank applies to your risk, under whatever structure you choose. Confirm the real figure with your bank. Do not plan on my illustration.</p>
+<p>At that illustrative cost, the five year instalment is Rs 214,109 a month. The machine produces Rs 350,000, so it covers the instalment 1.63 times, with Rs 135,891 a month to spare. That cover ratio is the debt service coverage ratio, DSCR, and on the Halal Growth tools page we treat 1.25 times as an indicative healthy level for an SME. At 1.63 times, this machine has room for a weak month, a delayed buyer or a repair bill. Total payments over five years come to Rs 12,846,562, of which Rs 3,846,562 is financing cost.</p>
+<p>Shorten the term to three years and the picture changes. The instalment rises to Rs 311,988 a month. Cover falls to 1.12 times, below that indicative 1.25 level. The total financing cost falls to Rs 2,231,566, a saving of Rs 1,614,996 against the five year term, but the owner must find an extra Rs 97,879 every month to earn that saving. If the machine&#x27;s cash falls by twenty percent, to Rs 280,000 in a weak period, cover on the three year term drops to 0.90 times. The machine no longer pays its own instalment. On the five year term, that same weak period still gives cover of 1.31 times. The five year term costs more in total and buys survival in the months that decide whether a business lives.</p>
+<p>Stretch the term to seven years and the instalment falls to Rs 173,671, with cover of 2.02 times. That looks comfortable, and comfort has a price. Total financing cost rises to Rs 5,588,347, which is Rs 1,741,785 more than the five year term. If the machine&#x27;s useful life is seven years, the owner finishes paying in the same year the machine is worn out, with nothing unencumbered to show for the discipline. Longer is not safer by default. Longer is simply more expensive, and it only earns its place when the asset&#x27;s life and cash flow genuinely need it.</p>
+<p>So the honest answer for this machine is neither the cheapest tenure nor the easiest instalment. It is the tenure the cash flow can carry with a cushion, inside the asset&#x27;s useful life. Here, that is five years.</p>
+<h2>The opposite mistake costs money too</h2>
+<p>Mismatch also runs the other way. Some owners take long money for a need that rises and falls, and then pay for money they are not using.</p>
+<p>Imagine a trader whose stock need peaks at Rs 8,000,000 in season and falls to Rs 2,000,000 in the lean months. If he takes the full Rs 8,000,000 as a three year term facility, principal alone is about Rs 222,222 a month, in season and out of season, whether the stock is on his shelves or not. In a lean month he is carrying roughly Rs 6,000,000 of financing that is not sitting in stock. At the same illustrative 15 percent, the cost of that idle Rs 6,000,000 is about Rs 75,000 for that month alone. A revolving limit, drawn up in season and paid down in the lean months, follows the need instead of charging him for the peak all year.</p>
+<p>There is a refinement here that good credit officers look for, and owners should understand it. Inside almost every working capital need there is a permanent layer, the core stock and receivables that never fall to zero even in the leanest month. That permanent layer behaves like a long term need, and funding all of it on a limit that must be renewed every year leaves the business exposed at every renewal. The fluctuating layer above the core belongs on revolving money. The permanent core deserves equity, retained profit, or term money that nobody can call in at the next renewal. When an owner tells me his working capital limit never comes down, even in his quiet season, I know part of that limit is not working capital at all. It is long term funding in disguise, and it should be structured honestly.</p>
+<h2>Where owners get caught</h2>
+<p>The first trap is the approval that is already in hand. A revolving limit sitting undrawn feels like free convenience, so the machine, the vehicle or the godown deposit quietly goes onto it. The convenience lasts until renewal, when the bank looks at the account conduct, sees a limit that never revolves, and asks the question the owner avoided at the start.</p>
+<p>The second trap is judging tenure by total cost alone. A shorter term almost always costs less in total, because you carry the balance for fewer months. That saving is real, but it is bought with monthly cash. If the monthly cash is not there in a weak quarter, the saving is an accounting comfort and a liquidity problem.</p>
+<p>The third trap is judging by instalment alone. A small instalment feels safe, but if the tenure runs beyond the asset&#x27;s useful life, you end up paying for an asset that no longer earns. Ask how many years the machine, vehicle or equipment will genuinely produce, and keep the financing comfortably inside that life.</p>
+<p>The fourth trap is forgetting the installation period. A machine that takes three months to install, test and commission earns nothing in those three months. If instalments of Rs 214,109 begin immediately, the owner must find Rs 642,327 before the machine produces its first rupee. A grace period aligned to commissioning is not a favour. It is correct structuring, and it should be discussed before signing, with a clear understanding of how financing cost is treated during the grace months under your contract.</p>
+<p>The fifth trap is assuming renewal. A revolving limit is a promise for its approved period, not a permanent source of funds. Banks renew on account conduct, financial statements, security values and their own appetite at that time. Building a long asset on the assumption of automatic renewal is building on someone else&#x27;s future decision.</p>
+<h2>A short checklist before you sign</h2>
+<ul>
+<li>Write down what the money is buying, and how many months or years that asset will produce cash.</li>
+<li>Estimate the monthly cash the asset adds, honestly, and test it at twenty percent below your estimate.</li>
+<li>Divide the amount to be financed by the months of the proposed tenure, and compare that principal burden with the monthly cash.</li>
+<li>Calculate the full instalment or rental, then divide monthly cash by that payment to get your DSCR.</li>
+<li>Keep the tenure inside the asset&#x27;s useful life, with unencumbered years to spare where you can.</li>
+<li>Separate your permanent working capital core from the seasonal peak, and fund each layer appropriately.</li>
+<li>Agree any grace period around installation and commissioning before you sign, not after.</li>
+<li>Ask what happens at renewal if the bank reduces the limit, and make sure the answer does not frighten you.</li>
+</ul>
+<h2>The bottom line</h2>
+<p>A good asset on the wrong tenure becomes a cash flow problem. A seasonal need on long money becomes an unnecessary cost. Neither mistake shows up in the purchase price, and both show up every month afterwards.</p>
+<p>Before you sign any facility, conventional or Islamic, put two numbers side by side. How long will this asset take to earn its cost back, and how long has the bank given me to pay? If the second number is much smaller than the first, you are not being disciplined. You are setting a trap for your own cash flow, and the business will spend the next year climbing out of it instead of growing.</p>
+<p>Match the money to the asset. It is one of the oldest rules in banking, and after 28+ years at the credit desk, I can tell you it is still the one that saves the most good businesses.</p>
+<p>By Irshad Ahmad Khan, Senior SME and Commercial banker, 28+ years in SME and Islamic banking. Halal Growth helps SME owners understand Islamic finance and bank credit in plain language, with free calculators you can run on your own figures.</p>
+<h2>Run your own numbers</h2>
+<p>The DSCR calculator on the tools page shows whether your cash flow covers your debt service with room to spare, which is the exact test this article applies to each tenure. Run your proposed instalment through it before you agree a tenure, and run it again with your cash flow reduced by twenty percent. The break-even calculator will also show how much you must sell each month before the instalment is even reached.</p>
+<p><a href="https://irshadakhan-halalgrowth.github.io/tools/">Free DSCR and break-even calculators</a></p>
+<p><a href="https://irshadakhan-halalgrowth.github.io/articles/cash-conversion-cycle.html">Profitable, Growing, and Out of Cash: The Cash Conversion Cycle Every SME Owner Should Know</a></p>
+<p><a href="https://irshadakhan-halalgrowth.github.io/articles/break-even-point.html">How Much Must You Sell Before You Earn One Rupee? The Break-Even Point Every SME Owner Should Know</a></p>
+<p><a href="https://irshadkhan92.gumroad.com/l/dscr-cash-flow-workbook">DSCR and Cash Flow Workbook in my Gumroad store</a></p>
+<p>Please note: this article is educational content for estimation and credit discussion. It is not a financing offer, a Shariah ruling, or financial advice. The business and machine in the worked example are an illustration with figures chosen by me to make the arithmetic visible, and the 15 percent financing cost used in the calculations is an illustration, not a market quote or any bank&#x27;s product terms. Rates, product terms and rules are as published on the draft date, Tuesday 22 December 2026, and must be confirmed with your bank or the issuing authority before you act.</p>
+  </article>
+
+  <div class="disclaimer">
+    <strong>Please note:</strong> This article is educational content based on general banking practice. It is not a financing offer, a credit decision, or financial advice. Bank policies, State Bank regulations and scheme terms change over time, always confirm the current requirements with your bank before applying.
+  </div>
+
+  <footer>
+    <span>Halal Growth, Islamic finance for SME &amp; commercial banking, by Irshad Ahmad Khan, Senior SME and Commercial Banking.</span>
+    <span><a href="../">Home</a> · <a href="../tools/">Tools</a> · Contact: halalgrowth.iak@gmail.com</span>
+  </footer>
+</div>
+</body>
+</html>
