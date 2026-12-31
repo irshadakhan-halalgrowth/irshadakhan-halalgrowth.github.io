@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Your Bank Statement Is Your Second Set of Books: How a Banker Actually Reads It | Halal Growth</title>
+<meta name="description" content="Claimed sales of Rs 120 million with only Rs 60 million banked, and an average balance of Rs 820,000 dressed up to Rs 4,600,000 at month end. How a banker reads credits, debits, average balance and account conduct." />
+<meta property="og:title" content="Your Bank Statement Is Your Second Set of Books: How a Banker Actually Reads It | Halal Growth" />
+<meta property="og:description" content="Claimed sales of Rs 120 million with only Rs 60 million banked, and an average balance of Rs 820,000 dressed up to Rs 4,600,000 at month end. How a banker reads credits, debits, average balance and account conduct." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F4EF;
+  --surface:#FFFFFF;
+  --surface-2:#EDF2EE;
+  --surface-3:#E6EDE8;
+  --ink:#14211B;
+  --ink-2:#2E4238;
+  --muted:#5E7268;
+  --line:#D9E0D8;
+  --emerald:#0B4A33;
+  --emerald-2:#117A55;
+  --emerald-dark:#072E20;
+  --gold:#B7892E;
+  --gold-2:#8A6518;
+  --gold-bg:#FBF3D9;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(11,74,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D1411;
+    --surface:#16211B;
+    --surface-2:#1B2A22;
+    --surface-3:#22352B;
+    --ink:#EDF3EF;
+    --ink-2:#C9D8CE;
+    --muted:#9DB0A4;
+    --line:#2B3F34;
+    --emerald:#35C48D;
+    --emerald-2:#4ED3A3;
+    --emerald-dark:#0B2E21;
+    --gold:#E2B44A;
+    --gold-2:#E2B44A;
+    --gold-bg:#2E2A12;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--emerald);text-decoration-color:color-mix(in srgb, var(--emerald) 40%, transparent);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px 56px}
+
+/* Top strip */
+.topstrip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.mark{width:44px;height:44px;border-radius:11px;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.02em;flex:none}
+@media (prefers-color-scheme: dark){.mark{color:#072E20}}
+.brand b{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.brand span{display:block;font-size:12.5px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+.top-link{font-size:13.5px;font-weight:600;border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px;text-decoration:none;color:var(--ink)}
+.top-link:hover{border-color:var(--emerald)}
+
+/* Article */
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-2)}
+.article{max-width:760px;margin:34px auto 0}
+.article h1{font-family:"Newsreader",Georgia,serif;font-size:40px;line-height:1.12;letter-spacing:-.02em;margin:10px 0 22px;font-weight:700}
+.article .standfirst{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:22px;line-height:1.45;color:var(--ink-2);margin:0 0 26px;padding-left:18px;border-left:3px solid var(--gold)}
+.article p{font-size:16.5px;line-height:1.8;color:var(--ink-2);margin:0 0 20px}
+.article strong{color:var(--ink)}
+.article h2{font-family:"Newsreader",Georgia,serif;font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:38px 0 14px;color:var(--ink)}
+.article h3{font-size:19px;line-height:1.35;font-weight:700;margin:30px 0 10px;color:var(--ink)}
+.article hr{border:0;height:1px;background:var(--line);margin:34px 0}
+.article ul{margin:0 0 20px;padding-left:22px}
+.article li{font-size:16.5px;line-height:1.75;color:var(--ink-2);margin-bottom:8px}
+.article li strong{color:var(--ink)}
+
+/* Comparison table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:24px 0 26px;background:var(--surface);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;background:var(--surface-2);padding:12px 14px;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td{padding:12px 14px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;color:var(--ink-2)}
+td:first-child{font-family:"IBM Plex Sans",sans-serif;font-weight:600;color:var(--ink)}
+th.num, td.num{text-align:right}
+
+/* Checklist */
+.checklist{list-style:none;margin:6px 0 26px;padding:0;display:grid;gap:12px;counter-reset:q}
+.checklist li{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15.5px;line-height:1.7;color:var(--ink-2);margin:0}
+.checklist li::before{counter-increment:q;content:counter(q);width:26px;height:26px;flex:none;border-radius:50%;background:var(--emerald);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;margin-top:3px}
+@media (prefers-color-scheme: dark){.checklist li::before{color:#072E20}}
+.checklist li strong{color:var(--ink)}
+
+/* Calculator callout */
+.callout{background:var(--emerald-dark);color:#EAF6EF;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin:30px 0 8px}
+.callout h3{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#E9C86B;font-family:"IBM Plex Sans",sans-serif;font-weight:700}
+.callout p{margin:0 0 16px;font-size:15px;color:#CDE8D8;line-height:1.65}
+.callout .cta{display:inline-block;background:#E9C86B;color:#072E20;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;text-decoration:none}
+.callout .cta:hover{filter:brightness(1.05)}
+
+/* Disclaimer + footer */
+.disclaimer{background:var(--gold-bg);border:1px solid color-mix(in srgb, var(--gold) 28%, var(--line));border-radius:14px;padding:18px 20px;font-size:13.5px;color:var(--ink-2);line-height:1.65;max-width:760px;margin:34px auto 0}
+.disclaimer strong{color:var(--gold-2)}
+footer{margin:28px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;max-width:760px}
+@media (max-width:620px){
+  .wrap{padding:0 14px 44px}
+  .article h1{font-size:31px}
+  .article .standfirst{font-size:19px}
+  .article p,.article li{font-size:15.5px}
+  .checklist li{font-size:14.5px;padding:15px}
+  table{font-size:12.5px}
+  th,td{padding:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <a class="brand" href="../" aria-label="Halal Growth home">
+      <div class="mark" aria-hidden="true">HG</div>
+      <div><b>Halal Growth</b><span>By Irshad Ahmad Khan, SME &amp; Islamic Banking</span></div>
+    </a>
+    <a class="top-link" href="../tools/">Tools</a>
+  </div>
+  <article class="article">
+    <div class="kicker">Halal Growth: SME banking, from the other side of the desk</div>
+<h1>Your Bank Statement Is Your Second Set of Books: How a Banker Actually Reads It</h1>
+<p class="standfirst"><em>Your shop can be busy and your file can still look weak. The statement shows the bank the business it can verify, month by month.</em></p>
+<p>The owner put his sales figure on the table with some pride.</p>
+<p>&quot;One hundred and twenty million last year,&quot; he said. &quot;You can see the shop. You can see the stock. Why does the bank keep asking for statements?&quot;</p>
+<p>I believed the shop was busy. That was not the question in front of me. The question was how much of that busy year the bank could actually see, month by month, in money that had passed through an account in the business name. When we added up his credits, the statement told a quieter story than the shop floor did.</p>
+<p>That gap, between the business you run and the business your statement shows, decides more SME files than most owners realise. In 28+ years as a Senior SME and Commercial banker, I have read statements the way you would read a diary, for habits, not for one big balance on one good day. Who pays you, how often, whether suppliers are paid from the same account, whether the balance survives salary day, whether a cheque comes back. A projection can promise anything. A statement has already happened.</p>
+<p>This matters more now, not less. The State Bank of Pakistan&#x27;s Prudential Regulations for SME Financing, updated on 16 July 2026, require banks and DFIs to have digital credit scoring models, their own or through partners, with the capacity to use transactional and cash flow data, bank account activity, digital supply chain data and other verifiable alternate data. That is Regulation R-15, in plain words. Your account activity is no longer just a supporting paper in the file. It is one of the named inputs into how your credit score can be built.</p>
+<p>So let us read a statement the way the credit desk reads it.</p>
+<h2>First, we compare your credits with your claimed sales</h2>
+<p>The first thing I do is simple. I add the credits for twelve months and set that total beside the sales in your accounts and your tax return. Nobody expects the two numbers to match to the rupee. Cash sales happen. Some buyers pay late, so this year&#x27;s sale becomes next year&#x27;s credit. A sensible banker allows for timing.</p>
+<p>What he cannot allow for is a business that claims one size and banks another, with no bridge between them.</p>
+<p>Suppose your accounts show sales of Rs 120 million. Your statement shows total credits of Rs 66 million, and Rs 6 million of that is money moved from your own other account and one reversed entry. Strip those out, because moving your own money is not a sale, and your real third party credits are Rs 60 million. That is exactly half of claimed sales, Rs 5 million a month coming through the account against Rs 10 million a month of claimed sales.</p>
+<p>Now the file has a question it must answer. Where is the other half? Perhaps it is genuine cash trade, kept outside the account. Perhaps it sits in a personal account. Perhaps the sales figure is dressed up. The banker does not know, and a banker who does not know will lend against the smaller number he can verify, or he will decline and ask you to build a record first. Neither answer feels fair to an owner who knows his shop is busy. Both answers follow from the evidence he chose to give the bank.</p>
+<p>Notice, too, that we strip out your own transfers. Owners sometimes move the same money between accounts before applying, hoping the credits will look larger. It does not work. Round trips are easy to spot, they add nothing to sales, and they cost you the one thing a credit file cannot spare, which is trust in the rest of your numbers.</p>
+<h2>Second, we look at who is paying you, and how regularly</h2>
+<p>A total is only the start. Next I look at the names and the rhythm.</p>
+<p>A healthy trading statement has a recognisable pattern. The same buyers pay again and again. Credits arrive through the month, not in one lump on the last day. In a seasonal business the peaks and troughs match the season the owner described, so the statement confirms his story instead of arguing with it.</p>
+<p>The worrying patterns are just as recognisable. One payer accounts for nearly all the credits, which means your whole repayment capacity hangs on one buyer&#x27;s mood. Credits appear only in the two months before the application, after a quiet year. Large round amounts arrive from individuals with no link to your trade. Cash deposits dominate, with no buyer names at all, so the bank cannot tell a sale from a loan from a relative.</p>
+<p>None of these patterns proves anything bad. A business can honestly depend on one big buyer. But each pattern changes the questions, and the size of facility the bank can defend to its own credit committee. If one buyer is your business, say so plainly and show the contract or the payment history. A named risk with evidence is lendable. An unnamed risk discovered by the banker is not.</p>
+<h2>Third, we read the debit side just as carefully</h2>
+<p>Owners watch their credits. Bankers watch both sides, because the debit side shows whether the business in the accounts is the business in the statement.</p>
+<p>Take the same example. Purchases in the accounts are Rs 84 million. Supplier payments through the account are Rs 42 million, again half. Wages, rent, utilities and tax payments should also appear, in amounts that roughly match the expenses claimed. When half the purchases and most of the expenses never touch the account, the bank is looking at half a business. It cannot work out your true margin from half a business, and it cannot be sure the cash it lends will move through channels it can monitor.</p>
+<p>Regulation R-10 also expects banks to monitor SME financing effectively, including operations in the SME account with the financing bank. If your real operations run somewhere else, monitoring shows an empty room.</p>
+<p>The debit side also shows discipline: payments made only after reminders, and owner drawings that jump whenever a big credit lands, leaving nothing for the instalment date. The statement shows that habit long before the first missed instalment proves it.</p>
+<h2>Fourth, the average balance matters more than the month end balance</h2>
+<p>Every owner knows the month end balance trick, and every banker knows it too. Money arrives just before the statement date, the balance looks strong for a photograph, and then it leaves.</p>
+<p>We do not lend against a photograph. We look at the average balance across the days of the month, and across several months. Let me show you why, with simple figures.</p>
+<p>Suppose that for 27 days of a 30 day month your balance sits at Rs 400,000. In the last 3 days a deposit lifts it to Rs 4,600,000, and that is the balance on your statement date. Your average daily balance is not Rs 4,600,000. It is 27 times Rs 400,000, plus 3 times Rs 4,600,000, divided by 30, which comes to Rs 820,000. The month end figure is about 5.6 times the average. A banker who averages your balance sees a business that normally carries a little over eight lakh, not one that carries forty six lakh.</p>
+<p>That is not a moral judgement. Many good businesses run lean and collect late. But if your proposed instalment is Rs 900,000 a month, a business whose average balance is Rs 820,000 has no cushion at all. One late buyer and the instalment bounces. The same instalment in a business carrying a steady average balance of Rs 1,800,000 is a different conversation, because a late week does not become a default.</p>
+<p>If you take one habit from this article, take this one. Build the average, not the photograph. Leave collections in the account a little longer. Pay suppliers on their due dates instead of in one panic. Let the balance breathe above your instalment, month after month. That quiet pattern is worth more than any single deposit.</p>
+<h2>Fifth, returned cheques and overdue marks speak loudly</h2>
+<p>A returned cheque is a small entry with a long echo. One return, explained honestly, with the payment made good quickly, is a story many bankers will accept. Businesses have bad weeks. A pattern of returns is different. It tells the bank that commitments are being issued against money that is not there, and that is exactly the habit a lender fears most.</p>
+<p>Keep this separate in your mind from your credit bureau record, because owners often mix the two. Under Regulation R-7, when a bank considers any credit proposal, including a renewal, enhancement or rescheduling, it must obtain the latest credit information report on the borrower from the Electronic Credit Information Bureau of the State Bank, known as e-CIB, or from a credit information bureau licensed and regulated by the State Bank. That report is about your borrowing history with financial institutions. Your statement is about your daily conduct. The bank reads both, and it reads them together. A clean bureau record with a messy statement raises questions. A tidy statement with an old overdue mark raises different questions, and there the regulation itself allows a bank to take exposure based on its internal risk assessment, with the reasons properly documented. Honesty and documents give the banker something to document. Silence gives him nothing.</p>
+<p>So if there is an old mark, settle what can be settled, keep the settlement letter, and be ready to explain the rest in plain words. If a cheque returned last year because a buyer failed you, say so and show what changed. Bankers forgive a bad season more easily than a surprise.</p>
+<h2>The same sales, two very different files</h2>
+<p>Let me put two owners side by side. Both claim sales of Rs 120 million. Both want the same facility, with an instalment of Rs 900,000 a month, which is Rs 10,800,000 over a year before we even discuss the rest of their obligations.</p>
+<p>The first owner is the one we have been reading. Third party credits of Rs 60 million, half his claimed sales. Supplier payments of Rs 42 million against purchases of Rs 84 million. An average balance of Rs 820,000 dressed up to Rs 4,600,000 at month end. The bank can verify half a business, with no cushion above the instalment. Whatever the shop floor looks like, this file will struggle, and the amount the bank can defend will be far below what he asked for.</p>
+<p>The second owner routes her trade through the account. Her third party credits are Rs 108 million, which is 90 percent of the same Rs 120 million of sales. Supplier payments through the account are Rs 76 million against the same Rs 84 million of purchases, a little over 90 percent. Her average balance sits near Rs 1,800,000 through the month, twice the proposed instalment, and her buyers pay in a rhythm that matches her invoices. The bank can see nearly the whole business, and the cushion is real. She has not earned a larger facility by being clever. She has earned it by being visible.</p>
+<p>Same sales. Same request. Different evidence. That is the whole lesson, and it is why I tell owners that the year before you apply is when the facility is really decided.</p>
+<h2>What can go wrong</h2>
+<p>The first mistake is applying first and tidying later. A statement is history. You cannot rewrite last year in the week before you apply, and sudden cosmetic deposits usually make the file look worse, not better.</p>
+<p>The second mistake is splitting the business across personal accounts, family accounts and cash, then presenting the smallest of them to the bank. The bank can only assess what it can see, and it will assume the unseen part is not available to repay it.</p>
+<p>The third mistake is treating the account as a pipe that must be emptied the moment money arrives. Drawings that strip the account bare tell the bank the instalment will compete with the owner&#x27;s household, and the household usually wins.</p>
+<p>The fourth mistake is hiding a problem the statement or the bureau report will reveal anyway. A returned cheque, an old overdue, a facility with another bank. These things are found. The only choice you have is whether the banker hears them from you, with documents, or finds them himself, without any.</p>
+<p>The fifth mistake is confusing activity with strength. Hundreds of small entries, money spinning between accounts, deposits and withdrawals of the same amounts. Volume is not turnover. A credit officer separates real trade from movement in minutes, and movement alone supports nothing.</p>
+<h2>A short checklist for the next twelve months</h2>
+<ul class="checklist">
+<li>Route buyer payments into the business account, and ask buyers to pay by transfer or cheque in the business name where you can.</li>
+<li>Pay suppliers, wages, rent and tax from the same account, so both sides of the business are visible in one place.</li>
+<li>Stop round trips between your own accounts. They add entries, not evidence.</li>
+<li>Watch your average balance, not the month end figure, and keep it comfortably above the instalment you one day want to carry.</li>
+<li>Never issue a cheque against money you are only hoping will arrive. One honest delay explained to a supplier is cheaper than a return on your statement.</li>
+<li>Keep settlement letters and explanations for any old overdue or returned cheque in one folder, ready before you are asked.</li>
+<li>Once a quarter, add up your credits and compare them with your sales. If the banked share is not rising, find out why while you still have time to fix it.</li>
+</ul>
+<h2>The bottom line</h2>
+<p>Your bank statement is your second set of books, and in some ways it is the more honest set, because it records what actually moved. The State Bank&#x27;s own SME rules now name bank account activity as an input to credit scoring, and they require a fresh credit information report on every proposal. Visibility is no longer a favour you do the bank. It is the currency your application is priced in.</p>
+<p>You do not need a perfect statement. You need a truthful one, built month by month, that shows the business you claim to run. Start twelve months before you need the money, and when you sit across from a banker, the statement will make your case before you finish your tea.</p>
+<p>Before you apply, test the repayment side honestly. Use the free DSCR calculator on the Halal Growth tools page to check whether your cash covers the instalment you have in mind, with room to spare.</p>
+<p>Halal Growth tools page:<br><a href="https://irshadakhan-halalgrowth.github.io/tools/">https://irshadakhan-halalgrowth.github.io/tools/</a></p>
+<p><em>Disclaimer: Regulation references in this article are as published by the State Bank of Pakistan in the Prudential Regulations for SME Financing updated on 16 July 2026, as read on 31 December 2026. Rules, scoring models and bank policies change, and each bank applies its own risk policy. Confirm the current position with your bank or the issuing authority before acting. The worked figures are illustrations chosen to show the arithmetic. They are not any bank&#x27;s offer, rate or approval.</em></p>
+  </article>
+
+  <div class="disclaimer">
+    <strong>Please note:</strong> This article is educational content based on general banking practice. It is not a financing offer, a credit decision, or financial advice. Bank policies, State Bank regulations and scheme terms change over time, always confirm the current requirements with your bank before applying.
+  </div>
+
+  <footer>
+    <span>Halal Growth, Islamic finance for SME &amp; commercial banking, by Irshad Ahmad Khan, Senior SME and Commercial Banking.</span>
+    <span><a href="../">Home</a> · <a href="../tools/">Tools</a> · Contact: halalgrowth.iak@gmail.com</span>
+  </footer>
+</div>
+</body>
+</html>
